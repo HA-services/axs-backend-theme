@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="axs_backend_theme.Systray">
+        <div class="o_axs_systray d-flex align-items-center h-100">
+            <span t-if="greetingText" class="o_axs_greeting d-none d-xl-inline me-2" t-out="greetingText"/>
+            <button type="button" class="o_axs_systray_btn o_axs_btn_apps" title="All apps" aria-label="All apps" t-on-click="openDrawer">
+                <i class="fa fa-th" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axs_systray_btn o_axs_btn_bookmarks d-none d-md-inline-flex" title="Bookmarks" aria-label="Bookmarks" t-on-click="openBookmarks">
+                <i class="fa fa-bookmark-o" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axs_systray_btn o_axs_btn_todo d-none d-md-inline-flex" title="To-do" aria-label="To-do" t-on-click="openTodo">
+                <i class="fa fa-check-square-o" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axs_systray_btn o_axs_btn_dark" title="Dark mode" aria-label="Dark mode" t-on-click="toggleDark">
+                <i t-att-class="dark ? 'fa fa-sun-o' : 'fa fa-moon-o'" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axs_systray_btn o_axs_btn_quick" title="Quick settings" aria-label="Quick settings" t-on-click="openQuick">
+                <i class="fa fa-sliders" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axs_systray_btn o_axs_btn_theme" title="Theme" aria-label="Theme" t-on-click="openCustomizer">
+                <i class="fa fa-paint-brush" aria-hidden="true"/>
+            </button>
+        </div>
+    </t>
+</templates>

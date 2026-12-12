@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- app icons -->
+    <record id="view_axs_app_icons_kanban" model="ir.ui.view">
+        <field name="name">ir.ui.menu.axs.app.icons.kanban</field>
+        <field name="model">ir.ui.menu</field>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+            <kanban create="0" delete="0">
+                <field name="id"/>
+                <field name="name"/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_global_click">
+                        <div class="d-flex align-items-center gap-3">
+                            <field name="web_icon_data" widget="image" options="{'size': [48, 48]}"/>
+                            <field name="name" class="fw-bold"/>
+                        </div>
+                    </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+    <record id="view_axs_app_icons_form" model="ir.ui.view">
+        <field name="name">ir.ui.menu.axs.app.icons.form</field>
+        <field name="model">ir.ui.menu</field>
+        <field name="priority" eval="99"/>
+        <field name="arch" type="xml">
+            <form create="0" delete="0">
+                <header>
+                    <button name="action_axs_restore_icon" type="object" string="Restore the original icon"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="name" readonly="1"/>
+                        <field name="web_icon" invisible="1"/>
+                        <field name="web_icon_data" widget="image" string="Icon" options="{'size': [96, 96]}"/>
+                    </group>
+                    <div class="text-muted">Square images of at least 128 x 128 pixels give the best result.</div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_axs_app_icons" model="ir.actions.act_window">
+        <field name="name">App Icons</field>
+        <field name="res_model">ir.ui.menu</field>
+        <field name="view_mode">kanban,form</field>
+        <field name="domain">[('parent_id', '=', False)]</field>
+        <field name="context">{'ir.ui.menu.full_list': True}</field>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'kanban', 'view_id': ref('view_axs_app_icons_kanban')}),
+            (0, 0, {'view_mode': 'form', 'view_id': ref('view_axs_app_icons_form')})]"/>
+    </record>
+
+    <record id="res_config_settings_view_form_axs_theme" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.axs.theme</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Theme" string="Theme" name="axs_backend_theme" logo="/axs_backend_theme/static/description/icon.png" groups="base.group_system">
+                    <block title="Theme" name="axs_theme_main">
+                        <setting id="axs_theme_editor" string="Company Theme" help="Layout, colours, fonts and styles every user starts with">
+                            <button name="action_axs_open_customizer" type="object" string="Open the theme editor" icon="fa-paint-brush" class="btn-link"/>
+                        </setting>
+                        <setting id="axs_theme_allow_user" help="Users may choose their own colours, layout and styles. Dark mode, zoom and favourite apps are always personal">
+                            <field name="axs_theme_allow_user"/>
+                        </setting>
+                        <setting id="axs_theme_icons" string="App Icons" help="Replace the icon of any app with your own image">
+                            <button name="%(axs_backend_theme.action_axs_app_icons)d" type="action" string="Change app icons" icon="fa-th" class="btn-link"/>
+                        </setting>
+                    </block>
+                    <block title="Branding" name="axs_theme_branding">
+                        <setting id="axs_brand_name" string="Brand Name" help="Replaces Odoo in the browser tab and on the login page">
+                            <field name="axs_brand_name" placeholder="e.g. Acme ERP"/>
+                        </setting>
+                        <!-- axs:webapp -->
+                        <setting id="axs_web_app_name" string="Installable App Name" help="Name of the app when it is installed from the browser">
+                            <field name="axs_web_app_name" placeholder="Odoo"/>
+                        </setting>
+                        <!-- /axs:webapp -->
+                        <setting id="axs_drawer_image" string="App Drawer Image" help="Background image users can choose for the app drawer">
+                            <field name="axs_drawer_image" widget="image" class="o_axs_settings_image"/>
+                        </setting>
+                        <setting id="axs_sidebar_image" string="Sidebar Image" help="Background image of the sidebar layouts">
+                            <field name="axs_sidebar_image" widget="image" class="o_axs_settings_image"/>
+                        </setting>
+                    </block>
+                    <block title="Login Page" name="axs_theme_login">
+                        <setting id="axs_login_style" string="Design" help="Look of the login page">
+                            <field name="axs_login_style"/>
+                        </setting>
+                        <setting id="axs_login_color" string="Background Colour" help="Colour of the login page designs, as #RRGGBB">
+                            <field name="axs_login_color" widget="color"/>
+                        </setting>
+                        <setting id="axs_login_tagline" string="Tagline" help="Shown under the brand on the split design">
+                            <field name="axs_login_tagline" placeholder="e.g. Everything your team needs, in one place"/>
+                        </setting>
+                        <setting id="axs_login_image" string="Image" help="Used by the split and full background designs">
+                            <field name="axs_login_image" widget="image" class="o_axs_settings_image"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
