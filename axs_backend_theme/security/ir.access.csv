@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_axs_theme_bookmark_user,axs.theme.bookmark user,axs.theme.bookmark,base.group_user,crud,
+access_axs_theme_todo_user,axs.theme.todo user,axs.theme.todo,base.group_user,crud,
+rule_axs_theme_bookmark_own,Theme bookmarks: own bookmarks,axs.theme.bookmark,,crud,"[('user_id', '=', user.id)]"
+rule_axs_theme_todo_own,Theme to-dos: own to-dos,axs.theme.todo,,crud,"[('user_id', '=', user.id)]"
