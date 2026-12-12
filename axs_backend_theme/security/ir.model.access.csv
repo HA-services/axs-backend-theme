@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_axs_theme_bookmark_user,axs.theme.bookmark user,model_axs_theme_bookmark,base.group_user,1,1,1,1
+access_axs_theme_todo_user,axs.theme.todo user,model_axs_theme_todo,base.group_user,1,1,1,1
