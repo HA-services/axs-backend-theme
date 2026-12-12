@@ -1,0 +1,386 @@
+// AXSync Backend Theme: form, list, dialog and loader styles chosen in the theme panel.
+
+html.o_axs_theme {
+    // ---------------------------------------------------------------- text size
+
+    &.o_axs_fs_small body.o_web_client {
+        font-size: 0.8125rem;
+    }
+    &.o_axs_fs_large body.o_web_client {
+        font-size: 0.975rem;
+    }
+
+    // ---------------------------------------------------------------- inputs
+
+    $inputs: ".o_field_widget input.o_input, .o_field_widget textarea.o_input, .o_field_widget select.o_input, .o_field_widget .o_input:not(div)";
+
+    &.o_axs_input_underline .o_form_view {
+        #{$inputs} {
+            border: 0;
+            border-bottom: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+            border-radius: 0;
+            background: transparent;
+        }
+    }
+    &.o_axs_input_filled .o_form_view.o_form_editable, &.o_axs_input_filled .o_form_view .o_form_editable {
+        #{$inputs} {
+            border: 1px solid transparent;
+            border-radius: 6px;
+            background: color-mix(in srgb, currentColor 6%, transparent);
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+    }
+    &.o_axs_input_rounded .o_form_view.o_form_editable, &.o_axs_input_rounded .o_form_view .o_form_editable {
+        #{$inputs} {
+            border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+            border-radius: 999px;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+        textarea.o_input {
+            border-radius: 12px;
+        }
+    }
+
+    // ---------------------------------------------------------------- checkboxes and radios
+
+    .form-check-input[type="checkbox"] {
+        transition: border-radius 0.12s;
+    }
+    &.o_axs_check_rounded .form-check-input[type="checkbox"] {
+        border-radius: 6px;
+    }
+    &.o_axs_check_circle .form-check-input[type="checkbox"] {
+        border-radius: 50%;
+    }
+    &.o_axs_check_square .form-check-input[type="checkbox"] {
+        border-radius: 0;
+    }
+    &.o_axs_radio_filled .form-check-input[type="radio"]:checked {
+        background-image: none;
+        background-color: var(--axs-primary);
+        box-shadow: inset 0 0 0 2px #fff;
+    }
+    &.o_axs_radio_ring .form-check-input[type="radio"]:checked {
+        background-image: none;
+        background-color: transparent;
+        border: 5px solid var(--axs-primary);
+    }
+    &.o_axs_radio_square .form-check-input[type="radio"] {
+        border-radius: 3px;
+    }
+
+    // ---------------------------------------------------------------- separators
+
+    &.o_axs_sep_line .o_horizontal_separator {
+        padding-bottom: 4px;
+        border-bottom: 2px solid var(--axs-primary);
+    }
+    &.o_axs_sep_dashed .o_horizontal_separator {
+        padding-bottom: 4px;
+        border-bottom: 1px dashed color-mix(in srgb, currentColor 40%, transparent);
+    }
+    &.o_axs_sep_tinted .o_horizontal_separator {
+        padding: 6px 10px;
+        border-radius: 6px;
+        background: var(--axs-primary-soft);
+        color: var(--axs-primary);
+    }
+
+    // ---------------------------------------------------------------- tabs
+
+    &.o_axs_tab_pills .o_notebook .nav-tabs {
+        gap: 4px;
+        border-bottom: 0;
+
+        .nav-link {
+            border: 0;
+            border-radius: 999px;
+            margin-bottom: 4px;
+
+            &.active {
+                background: var(--axs-primary);
+                color: var(--axs-on-primary);
+            }
+        }
+    }
+    &.o_axs_tab_underline .o_notebook .nav-tabs {
+        .nav-link {
+            border: 0;
+            border-bottom: 2px solid transparent;
+            background: transparent;
+
+            &.active {
+                border-bottom-color: var(--axs-primary);
+                color: var(--axs-primary);
+            }
+        }
+    }
+    &.o_axs_tab_boxed .o_notebook .nav-tabs {
+        gap: 2px;
+
+        .nav-link {
+            border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+            border-bottom: 0;
+            border-radius: 6px 6px 0 0;
+            background: color-mix(in srgb, currentColor 4%, transparent);
+
+            &.active {
+                background: var(--axs-primary);
+                border-color: var(--axs-primary);
+                color: var(--axs-on-primary);
+            }
+        }
+    }
+
+    // ---------------------------------------------------------------- dialogs
+
+    &.o_axs_anim_none .modal {
+        &.fade, &.fade .modal-dialog {
+            transition: none !important;
+        }
+    }
+    &.o_axs_anim_zoom .modal.fade .modal-dialog {
+        transform: scale(0.92);
+        transition: transform 0.18s ease-out;
+    }
+    &.o_axs_anim_zoom .modal.show .modal-dialog {
+        transform: none;
+    }
+    &.o_axs_anim_slide .modal.fade .modal-dialog {
+        transform: translateY(40px);
+        transition: transform 0.22s ease-out;
+    }
+    &.o_axs_anim_slide .modal.show .modal-dialog {
+        transform: none;
+    }
+    &.o_axs_anim_zoom .modal-dialog, &.o_axs_anim_slide .modal-dialog {
+        animation: o_axs_dialog_in 0.2s ease-out;
+    }
+    &.o_axs_anim_slide .modal-dialog {
+        animation-name: o_axs_dialog_slide;
+    }
+
+    // ---------------------------------------------------------------- lists
+
+    &.o_axs_density_compact .o_list_renderer .o_list_table {
+        > tbody > tr > td, > thead > tr > th {
+            padding-top: 2px;
+            padding-bottom: 2px;
+        }
+        > tbody > tr.o_data_row {
+            height: auto;
+        }
+    }
+    &.o_axs_density_comfortable .o_list_renderer .o_list_table > tbody > tr.o_data_row > td {
+        padding-top: 7px;
+        padding-bottom: 7px;
+    }
+    &.o_axs_striped .o_list_renderer .o_list_table > tbody > tr.o_data_row:nth-of-type(even):not(.o_selected_row) > td {
+        background-color: color-mix(in srgb, currentColor 3.5%, transparent);
+    }
+    &.o_axs_sticky .o_list_renderer .o_list_table {
+        > thead {
+            position: sticky;
+            top: 0;
+            z-index: 2;
+        }
+        > tfoot {
+            position: sticky;
+            bottom: 0;
+            z-index: 2;
+            background: var(--o-view-background-color, var(--bs-body-bg, #fff));
+
+            > tr > td {
+                background: inherit;
+                border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+            }
+        }
+    }
+
+    // ---------------------------------------------------------------- chatter below the form
+
+    &.o_axs_chatter_bottom {
+        .o_form_view .o_form_renderer:has(> .o-mail-Form-chatter.o-aside),
+        .o_form_view .o_form_renderer:has(> .o-mail-ChatterContainer.o-aside) {
+            flex-direction: column !important;
+            flex-wrap: nowrap !important;
+        }
+        .o_form_view .o-mail-Form-chatter.o-aside, .o_form_view .o-mail-ChatterContainer.o-aside {
+            width: 100% !important;
+            max-width: none !important;
+            flex-basis: auto !important;
+            border-left: 0 !important;
+            border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+        }
+        .o_form_view .o_FormRenderer_chatterContainer.o-aside {
+            width: 100% !important;
+            max-width: none !important;
+            flex: 1 1 auto !important;
+            border-left: 0 !important;
+        }
+        .o_form_view .o_form_renderer:has(> .o_FormRenderer_chatterContainer.o-aside) {
+            flex-direction: column !important;
+            flex-wrap: nowrap !important;
+        }
+    }
+
+    // ---------------------------------------------------------------- loading indicator
+
+    &:not(.o_axs_loader_default) .o_loading_indicator {
+        width: 44px;
+        height: 30px;
+        padding: 0;
+        background: transparent !important;
+        box-shadow: none;
+        color: transparent !important;
+        font-size: 0 !important;
+        overflow: visible;
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 6px;
+            right: 12px;
+        }
+    }
+    &.o_axs_loader_spinner .o_loading_indicator::after {
+        width: 18px;
+        height: 18px;
+        border: 2px solid var(--axs-primary-soft);
+        border-top-color: var(--axs-primary);
+        border-radius: 50%;
+        animation: o_axs_spin 0.7s linear infinite;
+    }
+    &.o_axs_loader_ring .o_loading_indicator::after {
+        width: 20px;
+        height: 20px;
+        border: 3px solid var(--axs-primary);
+        border-right-color: transparent;
+        border-radius: 50%;
+        animation: o_axs_spin 0.9s linear infinite;
+    }
+    &.o_axs_loader_dual .o_loading_indicator::after {
+        width: 20px;
+        height: 20px;
+        border: 3px solid transparent;
+        border-top-color: var(--axs-primary);
+        border-bottom-color: var(--axs-primary);
+        border-radius: 50%;
+        animation: o_axs_spin 0.8s linear infinite;
+    }
+    &.o_axs_loader_dots .o_loading_indicator::after {
+        width: 8px;
+        height: 8px;
+        top: 11px;
+        right: 26px;
+        border-radius: 50%;
+        background: var(--axs-primary);
+        box-shadow: 12px 0 var(--axs-primary), 24px 0 var(--axs-primary);
+        animation: o_axs_blink 0.9s ease-in-out infinite;
+    }
+    &.o_axs_loader_bars .o_loading_indicator::after {
+        width: 4px;
+        height: 16px;
+        right: 28px;
+        background: var(--axs-primary);
+        box-shadow: 7px 0 var(--axs-primary), 14px 0 var(--axs-primary);
+        animation: o_axs_bars 0.8s ease-in-out infinite;
+    }
+    &.o_axs_loader_pulse .o_loading_indicator::after {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: var(--axs-primary);
+        animation: o_axs_pulse 1s ease-out infinite;
+    }
+    &.o_axs_loader_wave .o_loading_indicator::after {
+        width: 26px;
+        height: 6px;
+        top: 12px;
+        border-radius: 3px;
+        background: linear-gradient(90deg, var(--axs-primary-soft), var(--axs-primary), var(--axs-primary-soft));
+        background-size: 200% 100%;
+        animation: o_axs_wave 0.9s linear infinite;
+    }
+    &.o_axs_loader_square .o_loading_indicator::after {
+        width: 16px;
+        height: 16px;
+        background: var(--axs-primary);
+        animation: o_axs_flip 1.1s ease-in-out infinite;
+    }
+    &.o_axs_loader_bounce .o_loading_indicator::after {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: var(--axs-primary);
+        animation: o_axs_bounce 0.6s ease-in-out infinite alternate;
+    }
+    &.o_axs_loader_progress .o_loading_indicator {
+        position: fixed !important;
+        inset: 0 0 auto 0 !important;
+        width: 100% !important;
+        height: 3px !important;
+
+        &::after {
+            top: 0;
+            left: 0;
+            right: auto;
+            width: 35%;
+            height: 3px;
+            background: var(--axs-primary);
+            animation: o_axs_progress 1.1s ease-in-out infinite;
+        }
+    }
+}
+
+@keyframes o_axs_spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes o_axs_blink {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+@keyframes o_axs_bars {
+    0%, 100% { transform: scaleY(0.5); }
+    50% { transform: scaleY(1.2); }
+}
+
+@keyframes o_axs_pulse {
+    from { transform: scale(0.3); opacity: 1; }
+    to { transform: scale(1.2); opacity: 0; }
+}
+
+@keyframes o_axs_wave {
+    from { background-position: 200% 0; }
+    to { background-position: 0 0; }
+}
+
+@keyframes o_axs_flip {
+    0% { transform: perspective(60px) rotateX(0) rotateY(0); }
+    50% { transform: perspective(60px) rotateX(-180deg) rotateY(0); }
+    100% { transform: perspective(60px) rotateX(-180deg) rotateY(-180deg); }
+}
+
+@keyframes o_axs_bounce {
+    from { transform: translateY(-6px); }
+    to { transform: translateY(6px); }
+}
+
+@keyframes o_axs_progress {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(300%); }
+}
+
+@keyframes o_axs_dialog_in {
+    from { transform: scale(0.92); opacity: 0; }
+    to { transform: none; opacity: 1; }
+}
+
+@keyframes o_axs_dialog_slide {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: none; opacity: 1; }
+}

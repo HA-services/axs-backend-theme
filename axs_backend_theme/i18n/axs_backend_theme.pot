@@ -1,0 +1,1030 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_backend_theme
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 11:33+0000\n"
+"PO-Revision-Date: 2026-12-12 11:33+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">App Drawer Image</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">App Icons</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">Background Colour</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">Brand Name</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">Company Theme</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">Design</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">Image</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">Sidebar Image</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "<span class=\"o_form_label\">Tagline</span>"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-python
+#: code:addons/axs_backend_theme/models/bookmark.py:0
+#, python-format
+msgid "A bookmark must be a page of this database."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Add"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Add to favourites"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "All apps"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_drawer_image
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_drawer_image
+msgid "App Drawer Image"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.actions.act_window,name:axs_backend_theme.action_axs_app_icons
+msgid "App Icons"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "App drawer"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Apps"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Back to the company theme."
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Background image of the sidebar layouts"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Background image users can choose for the app drawer"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Bookmark this page"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "Bookmarks"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_brand_name
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_brand_name
+msgid "Brand Name"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Branding"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "By category"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields.selection,name:axs_backend_theme.selection__res_company__axs_login_style__card
+msgid "Centred card"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Change app icons"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Chatter"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Checkboxes"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Close"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Collapse the sidebar"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Colour of the login page designs, as #RRGGBB"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Colours"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model,name:axs_backend_theme.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Company image"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Company theme"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Company theme saved."
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,help:axs_backend_theme.field_res_company__axs_theme_prefs
+msgid "Company theme, stored as JSON."
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model,name:axs_backend_theme.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__create_uid
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__create_date
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Custom"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "Dark mode"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Debug mode"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Delete"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Density"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Dialogs"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__display_name
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__done
+#, python-format
+msgid "Done"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Drawer colour"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__date_deadline
+msgid "Due"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Due date"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-python
+#: code:addons/axs_backend_theme/models/res_company.py:0
+#, python-format
+msgid "Enter the login background colour as #RRGGBB."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Expand the sidebar"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Favourites"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Font"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Forms"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields.selection,name:axs_backend_theme.selection__res_company__axs_login_style__background
+msgid "Full background"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Full screen"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good afternoon"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good evening"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Good morning"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Greeting in the top bar"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Group apps by category"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model,name:axs_backend_theme.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__id
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.view_axs_app_icons_form
+msgid "Icon"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Inputs"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_web_app_name
+msgid "Installable App Name"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Language"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark____last_update
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__write_uid
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__write_date
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Layout"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Layout, colours, fonts and styles every user starts with"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Leave debug mode"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Light mode"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Lists"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Loading indicator"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_login_color
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_login_color
+msgid "Login Background Colour"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_login_image
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_login_image
+msgid "Login Image"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Login Page"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_login_style
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_login_style
+msgid "Login Page Design"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_login_tagline
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_login_tagline
+msgid "Login Tagline"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Look of the login page"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Main colour"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model,name:axs_backend_theme.model_ir_ui_menu
+msgid "Menu"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Menus"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Mini sidebar"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields.selection,name:axs_backend_theme.selection__res_company__axs_login_style__minimal
+msgid "Minimal"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Motion"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "My theme"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__name
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__name
+msgid "Name"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,help:axs_backend_theme.field_res_config_settings__axs_web_app_name
+msgid "Name of the app when Odoo is installed from the browser."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Name of this page"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "No app or menu matches your search."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "No bookmark yet. Save the page you are on with the button above."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Nothing to do. Add your first task above."
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields.selection,name:axs_backend_theme.selection__res_company__axs_login_style__default
+msgid "Odoo default"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-python
+#: code:addons/axs_backend_theme/models/res_users.py:0
+#, python-format
+msgid "Only administrators can change the company theme."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Open tasks: "
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Open the theme editor"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Other"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Page bookmarked"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Personal"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_users__axs_theme_prefs
+msgid "Personal Theme"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,help:axs_backend_theme.field_res_users__axs_theme_prefs
+msgid "Personal theme preferences, stored as JSON."
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.login_layout_axs_theme
+msgid "Powered by"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Preview PDF reports before downloading"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "Quick settings"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Radio buttons"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Refresh"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Remove from favourites"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Replace the icon of any app with your own image"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,help:axs_backend_theme.field_res_company__axs_brand_name
+#: model:ir.model.fields,help:axs_backend_theme.field_res_config_settings__axs_brand_name
+msgid "Replaces \"Odoo\" in the browser tab title and on the login page."
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Replaces Odoo in the browser tab and on the login page"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Report"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.view_axs_app_icons_form
+msgid "Restore the original icon"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Save"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Search apps and menus"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Search apps and menus..."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Separators"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__sequence
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Shown under the brand on the split design"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Sidebar"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_sidebar_image
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_sidebar_image
+msgid "Sidebar Image"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Size"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Something to do"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields.selection,name:axs_backend_theme.selection__res_company__axs_login_style__split
+msgid "Split with image"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.view_axs_app_icons_form
+msgid "Square images of at least 128 x 128 pixels give the best result."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Sticky header and totals"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Striped rows"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Tabs"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Text"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+#, python-format
+msgid "Theme"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model,name:axs_backend_theme.model_axs_theme_bookmark
+msgid "Theme Bookmark"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_theme_prefs
+msgid "Theme Preferences"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model,name:axs_backend_theme.model_axs_theme_todo
+msgid "Theme To-do"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Theme saved."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-python
+#: code:addons/axs_backend_theme/models/res_users.py:0
+#, python-format
+msgid "This language is not installed."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#: code:addons/axs_backend_theme/static/src/xml/systray.xml:0
+#, python-format
+msgid "To-do"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Top bar"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Top menu"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__url
+msgid "Url"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Use the company theme"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "Used by the split and full background designs"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model,name:axs_backend_theme.model_res_users
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_bookmark__user_id
+#: model:ir.model.fields,field_description:axs_backend_theme.field_axs_theme_todo__user_id
+msgid "User"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_company__axs_theme_allow_user
+#: model:ir.model.fields,field_description:axs_backend_theme.field_res_config_settings__axs_theme_allow_user
+msgid "Users Can Customise the Theme"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid ""
+"Users may choose their own colours, layout and styles. Dark mode, zoom and "
+"favourite apps are always personal"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model:ir.model.fields,help:axs_backend_theme.field_res_company__axs_theme_allow_user
+#: model:ir.model.fields,help:axs_backend_theme.field_res_config_settings__axs_theme_allow_user
+msgid ""
+"When unticked, every user sees the company theme. Dark mode, zoom, favourite"
+" apps and the sidebar state stay personal."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-python
+#: code:addons/axs_backend_theme/models/res_users.py:0
+#, python-format
+msgid "Your company does not allow personal themes."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid ""
+"Your company sets the theme. You can still choose dark mode, zoom and the "
+"sidebar."
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Zoom"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Zoom in"
+msgstr ""
+
+#. module: axs_backend_theme
+#. odoo-javascript
+#: code:addons/axs_backend_theme/static/src/js/theme_core.js:0
+#, python-format
+msgid "Zoom out"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "e.g. Acme ERP"
+msgstr ""
+
+#. module: axs_backend_theme
+#: model_terms:ir.ui.view,arch_db:axs_backend_theme.res_config_settings_view_form_axs_theme
+msgid "e.g. Everything your team needs, in one place"
+msgstr ""
